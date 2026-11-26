@@ -162,6 +162,15 @@ search:
   complete:
     - get_search_engine_info
 
+searchconsole:
+  core:
+    - list_search_console_sites
+    - query_search_analytics
+  extended:
+    - inspect_search_console_url
+    - list_search_console_sitemaps
+  complete: []
+
 appscript:
   core:
     - get_script_project

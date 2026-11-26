@@ -69,6 +69,7 @@ from auth.scopes import (
     CONTACTS_SCOPE,
     CONTACTS_READONLY_SCOPE,
     CUSTOM_SEARCH_SCOPE,
+    SEARCH_CONSOLE_READONLY_SCOPE,
     SCRIPT_PROJECTS_SCOPE,
     SCRIPT_PROJECTS_READONLY_SCOPE,
     SCRIPT_DEPLOYMENTS_SCOPE,
@@ -616,6 +617,7 @@ SERVICE_CONFIGS = {
     "tasks": {"service": "tasks", "version": "v1"},
     "people": {"service": "people", "version": "v1"},
     "customsearch": {"service": "customsearch", "version": "v1"},
+    "searchconsole": {"service": "searchconsole", "version": "v1"},
     "script": {"service": "script", "version": "v1"},
 }
 
@@ -664,6 +666,8 @@ SCOPE_GROUPS = {
     "contacts_read": CONTACTS_READONLY_SCOPE,
     # Custom Search scope
     "customsearch": CUSTOM_SEARCH_SCOPE,
+    # Search Console scope
+    "searchconsole_read": SEARCH_CONSOLE_READONLY_SCOPE,
     # Apps Script scopes
     "script_readonly": SCRIPT_PROJECTS_READONLY_SCOPE,
     "script_projects": SCRIPT_PROJECTS_SCOPE,

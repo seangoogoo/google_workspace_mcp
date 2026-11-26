@@ -75,6 +75,9 @@ CONTACTS_OTHER_READONLY_SCOPE = (
 # Google Custom Search API scope
 CUSTOM_SEARCH_SCOPE = "https://www.googleapis.com/auth/cse"
 
+# Google Search Console API scope (read-only; this server exposes no write tools)
+SEARCH_CONSOLE_READONLY_SCOPE = "https://www.googleapis.com/auth/webmasters.readonly"
+
 # Google Apps Script API scopes
 SCRIPT_PROJECTS_SCOPE = "https://www.googleapis.com/auth/script.projects"
 SCRIPT_PROJECTS_READONLY_SCOPE = (
@@ -199,6 +202,8 @@ CONTACTS_SCOPES = [
 
 CUSTOM_SEARCH_SCOPES = [CUSTOM_SEARCH_SCOPE]
 
+SEARCH_CONSOLE_SCOPES = [SEARCH_CONSOLE_READONLY_SCOPE]
+
 SCRIPT_SCOPES = [
     SCRIPT_PROJECTS_SCOPE,
     SCRIPT_PROJECTS_READONLY_SCOPE,
@@ -224,6 +229,7 @@ TOOL_SCOPES_MAP = {
     "tasks": TASKS_SCOPES,
     "contacts": CONTACTS_SCOPES,
     "search": CUSTOM_SEARCH_SCOPES,
+    "searchconsole": SEARCH_CONSOLE_SCOPES,
     "appscript": SCRIPT_SCOPES,
 }
 
@@ -245,6 +251,7 @@ TOOL_READONLY_SCOPES_MAP = {
     "tasks": [TASKS_READONLY_SCOPE],
     "contacts": [CONTACTS_READONLY_SCOPE, CONTACTS_OTHER_READONLY_SCOPE],
     "search": CUSTOM_SEARCH_SCOPES,
+    "searchconsole": SEARCH_CONSOLE_SCOPES,
     "appscript": [
         SCRIPT_PROJECTS_READONLY_SCOPE,
         SCRIPT_DEPLOYMENTS_READONLY_SCOPE,

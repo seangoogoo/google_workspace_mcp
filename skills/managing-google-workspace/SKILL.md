@@ -1,7 +1,7 @@
 ---
 name: managing-google-workspace
 description: >
-  Manages Google Workspace operations across 12 services (Gmail, Drive, Calendar, Docs, Sheets, Slides, Forms, Tasks, Contacts, Chat, Apps Script, Custom Search).
+  Manages Google Workspace operations across 13 services (Gmail, Drive, Calendar, Docs, Sheets, Slides, Forms, Tasks, Contacts, Chat, Apps Script, Custom Search, Search Console).
   Supports MCP tools or the workspace-cli client. Provides tool routing, workflows, and parameter guidance for every tool.
   Triggers for "check my email", "find a file", "schedule a meeting", "update the spreadsheet", "share a doc",
   "create a presentation", "add a task", "look up a contact", or any mention of Google Workspace services.
@@ -278,6 +278,17 @@ For parameters: [references/apps-script.md](references/apps-script.md)
 | Get search engine info | `get_search_engine_info` |
 
 For parameters: [references/search.md](references/search.md)
+
+### Google Search Console (read-only)
+
+| Task | Tool |
+|------|------|
+| List accessible properties | `list_search_console_sites` |
+| Clicks, impressions, CTR, position by query/page/country/device/date | `query_search_analytics` |
+| Index status of one URL | `inspect_search_console_url` |
+| Submitted sitemaps and their status | `list_search_console_sitemaps` |
+
+For parameters: [references/search-console.md](references/search-console.md)
 
 ### Auth
 

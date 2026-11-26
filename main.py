@@ -269,6 +269,7 @@ SERVICE_MODULES = {
     "tasks": "gtasks.tasks_tools",
     "contacts": "gcontacts.contacts_tools",
     "search": "gsearch.search_tools",
+    "searchconsole": "gsearchconsole.search_console_tools",
     "appscript": "gappsscript.apps_script_tools",
 }
 VALID_SERVICES = frozenset(SERVICE_MODULES)
@@ -287,6 +288,7 @@ SERVICE_ICONS = {
     "tasks": "📋",
     "contacts": "👤",
     "search": "🔍",
+    "searchconsole": "📈",
     "appscript": "📜",
 }
 

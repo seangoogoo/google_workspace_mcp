@@ -107,6 +107,7 @@ class EnhancedLogFormatter(logging.Formatter):
             "gslides.slides_tools": "[SLIDES]",
             "gtasks.tasks_tools": "[TASKS]",
             "gsearch.search_tools": "[SEARCH]",
+            "gsearchconsole.search_console_tools": "[SEARCHCONSOLE]",
             "auth.service_decorator": "[TOOL]",
             "gcontacts.contacts_tools": "[CONTACTS]",
             "gappsscript.apps_script_tools": "[APPSCRIPT]",

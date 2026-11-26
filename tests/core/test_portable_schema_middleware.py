@@ -17,6 +17,7 @@ import gdrive.drive_tools  # noqa: F401
 import gforms.forms_tools  # noqa: F401
 import gmail.gmail_tools  # noqa: F401
 import gsearch.search_tools  # noqa: F401
+import gsearchconsole.search_console_tools  # noqa: F401
 import gsheets.sheets_tools  # noqa: F401
 import gslides.slides_tools  # noqa: F401
 import gtasks.tasks_tools  # noqa: F401

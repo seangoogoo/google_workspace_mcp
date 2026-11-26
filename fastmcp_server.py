@@ -163,6 +163,7 @@ import gforms.forms_tools
 import gslides.slides_tools
 import gtasks.tasks_tools
 import gsearch.search_tools
+import gsearchconsole.search_console_tools
 
 # Configure tool registration
 wrap_server_tool_method(server)
@@ -179,6 +180,7 @@ all_services = [
     "slides",
     "tasks",
     "search",
+    "searchconsole",
 ]
 set_enabled_tools(all_services)  # Set enabled services for scopes
 set_enabled_tool_names(None)  # Don't filter individual tools - enable all

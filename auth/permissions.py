@@ -52,6 +52,7 @@ from auth.scopes import (
     CONTACTS_READONLY_SCOPE,
     CONTACTS_OTHER_READONLY_SCOPE,
     CUSTOM_SEARCH_SCOPE,
+    SEARCH_CONSOLE_READONLY_SCOPE,
     SCRIPT_PROJECTS_SCOPE,
     SCRIPT_PROJECTS_READONLY_SCOPE,
     SCRIPT_DEPLOYMENTS_SCOPE,
@@ -123,6 +124,10 @@ SERVICE_PERMISSION_LEVELS: Dict[str, List[Tuple[str, List[str]]]] = {
     "search": [
         ("readonly", [CUSTOM_SEARCH_SCOPE]),
         ("full", [CUSTOM_SEARCH_SCOPE]),
+    ],
+    "searchconsole": [
+        ("readonly", [SEARCH_CONSOLE_READONLY_SCOPE]),
+        ("full", [SEARCH_CONSOLE_READONLY_SCOPE]),
     ],
     "appscript": [
         (
